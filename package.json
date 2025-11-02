@@ -1,0 +1,27 @@
+{
+  "name": "langchain-js-examples",
+  "version": "1.0.0",
+  "description": "LangChain JavaScript 示例 - 工具调用和工作流",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "langchain",
+    "javascript",
+    "ai",
+    "llm"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@langchain/openai": "^0.3.0",
+    "@langchain/core": "^0.3.0",
+    "@langchain/community": "^0.3.0",
+    "csv-parse": "^5.5.0"
+  },
+  "devDependencies": {
+    "node": ">=18.0.0"
+  }
+}
